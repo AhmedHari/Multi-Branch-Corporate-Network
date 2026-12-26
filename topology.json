@@ -1,0 +1,48 @@
+{
+    "routers": [
+        {
+            "name": "HQ",
+            "rid": "10.255.0.1",
+            "lan": "10.60.10.0/24"
+        },
+        {
+            "name": "BRANCH-A",
+            "rid": "10.255.0.2",
+            "lan": "10.60.20.0/24"
+        },
+        {
+            "name": "BRANCH-B",
+            "rid": "10.255.0.3",
+            "lan": "10.60.30.0/24"
+        }
+    ],
+    "links": [
+        {
+            "id": "HQ-A",
+            "a": "HQ",
+            "a_port": "GigabitEthernet0/1",
+            "b": "BRANCH-A",
+            "b_port": "GigabitEthernet0/1",
+            "subnet": "10.60.100.0/30",
+            "cost": 10
+        },
+        {
+            "id": "HQ-B",
+            "a": "HQ",
+            "a_port": "GigabitEthernet0/2",
+            "b": "BRANCH-B",
+            "b_port": "GigabitEthernet0/1",
+            "subnet": "10.60.100.4/30",
+            "cost": 10
+        },
+        {
+            "id": "A-B",
+            "a": "BRANCH-A",
+            "a_port": "GigabitEthernet0/2",
+            "b": "BRANCH-B",
+            "b_port": "GigabitEthernet0/2",
+            "subnet": "10.60.100.8/30",
+            "cost": 30
+        }
+    ]
+}

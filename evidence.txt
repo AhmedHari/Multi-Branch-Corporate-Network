@@ -1,0 +1,23 @@
+test_branch_path (test_wan.Tests.test_branch_path) ... ok
+test_cost (test_wan.Tests.test_cost) ... ok
+test_failover (test_wan.Tests.test_failover) ... ok
+test_ios (test_wan.Tests.test_ios) ... ok
+test_isolation (test_wan.Tests.test_isolation) ... ok
+test_normal (test_wan.Tests.test_normal) ... ok
+test_overlap (test_wan.Tests.test_overlap) ... ok
+test_port (test_wan.Tests.test_port) ... ok
+test_recovery (test_wan.Tests.test_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.006s
+
+OK
+PASS: topology, interface allocation, subnets, router IDs, cost range
+Failed: none => (10, ('HQ', 'BRANCH-A'))
+Failed: ['HQ-A'] => (40, ('HQ', 'BRANCH-B', 'BRANCH-A'))
+Failed: ['HQ-A', 'A-B'] => UNREACHABLE
+Failed: none => (10, ('HQ', 'BRANCH-A'))
+Model only; no live IOS convergence measured.
+/tmp/academy-wan-configs/HQ.txt
+/tmp/academy-wan-configs/BRANCH-A.txt
+/tmp/academy-wan-configs/BRANCH-B.txt
